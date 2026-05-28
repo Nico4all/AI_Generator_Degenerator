@@ -1,0 +1,20 @@
+{
+  "restoration": {
+    "fid": 254.0905184669311,
+    "n_images": 100,
+    "vgg_perceptual_mean": 0.0031104704531608146,
+    "vgg_perceptual_std": 0.0010234616989408141
+  },
+  "super_resolution": {
+    "fid": 211.37760209491148,
+    "n_images": 100,
+    "vgg_perceptual_mean": 0.0019857294915873354,
+    "vgg_perceptual_std": 0.0011121451828156553
+  },
+  "edges_to_image": {
+    "fid": 313.14687864393113,
+    "n_images": 100,
+    "vgg_perceptual_mean": 0.006665811098646373,
+    "vgg_perceptual_std": 0.001151105797273635
+  }
+}

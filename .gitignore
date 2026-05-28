@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset y artefactos pesados
+dataset/
+raw_div2k/
+checkpoints/*
+!checkpoints/.gitkeep
+
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# TensorBoard
+logs/
+
+# Build / dist
+build/
+dist/
+*.egg-info/
